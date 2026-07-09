@@ -13,7 +13,7 @@ class Banner extends React.Component {
                                 <div className="banner-title-name">
                                     <h2 className="m-tb0">{this.props.title}</h2>            
                                  <p style={{ whiteSpace: 'pre-line' }}>
-                                        {"Our Love for Architecture\nWe are A Passionate Team Dedicated To Creating Stunning Architecture."}
+                                        {"Where Design Meets Execution \nWe bring ideas to life through smart planning, elegant design, and quality construction."}
                                     </p>                                    
                                 </div>
                             </div>

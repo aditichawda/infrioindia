@@ -180,13 +180,13 @@ function ContactUs() {
                   titleExact
                   title="Contact Infrio India – Get Architectural Solutions"
                   description="Contact Infrio India for expert architectural design, interior design & building solutions. Call, email or visit us to discuss your next project and bring your vision to life with sustainable and creative design."
-                  keywords="Infrio contact, architecture consultation India, interior design inquiry, design firm contact info, reach Infrio India, schedule design appointment, sustainable design consultation"
+                  keywords="Infrio contact, architecture consultation India, interior design enquiry, design firm contact info, reach Infrio India, schedule design appointment, sustainable design consultation"
                   canonicalPath="/contact-us"
                 />
                 <Header2 />
                 <div className="page-content">
-                    <Banner title="Contact Us Form" pagename="Contact us" description="Our Love for Architecture
-We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                    <Banner title="Contact Us" pagename="Contact us" description="Better Spaces, Better Futures
+Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.." bgimage={bnrimg}/>
                     {/* SECTION CONTENTG START */}
                     <div className="section-full p-t80 p-b10 inner-page-padding">
                         {/* LOCATION BLOCK*/}
@@ -201,8 +201,8 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
                                                 {/* TITLE START */}
                                                 <div className="section-head">
                                                     <div className="sx-separator-outer separator-left">
-                                                        <div className="sx-separator bg-white bg-moving bg-repeat-x" style={{ backgroundImage: 'url(images/background/cross-line2.png)' }}>
-                                                            <h3 className="sep-line-one">Form</h3>
+                                                        <div className="" style={{ backgroundImage: 'url(images/background/cross-line2.png)' }}>
+                                                            <h3 className="">Get a free consultation</h3>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -402,8 +402,8 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
                                                 {/* TITLE START */}
                                                 <div className="section-head">
                                                     <div className="sx-separator-outer separator-left">
-                                                        <div className="sx-separator bg-white bg-moving bg-repeat-x" style={{ backgroundImage: 'url(images/background/cross-line2.png)' }}>
-                                                            <h3 className="sep-line-one">Info</h3>
+                                                        <div className="bg-white" style={{ backgroundImage: 'url(images/background/cross-line2.png)' }}>
+                                                            <h3 >Contact details</h3>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -411,22 +411,22 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
                                                 <div className="sx-icon-box-wraper left p-b30">
                                                     <div className="icon-xs"><i className="fa fa-phone" /></div>
                                                     <div className="icon-content">
-                                                        <h5 className="m-t0">Phone number</h5>
+                                                        <h5 className="m-t0">Phone</h5>
                                                         <p>(+91) 900-1457-000</p>
                                                     </div>
                                                 </div>
                                                 <div className="sx-icon-box-wraper left p-b30">
                                                     <div className="icon-xs"><i className="fa fa-envelope" /></div>
                                                     <div className="icon-content">
-                                                        <h5 className="m-t0">Email address</h5>
+                                                        <h5 className="m-t0">Email</h5>
                                                         <p>info@infrioindia.com</p>
                                                     </div>
                                                 </div>
                                                 <div className="sx-icon-box-wraper left">
                                                     <div className="icon-xs"><i className="fa fa-map-marker" /></div>
                                                     <div className="icon-content">
-                                                        <h5 className="m-t0">Address info</h5>
-                                                        <p>Shop no 5, Iris Park, Indore</p>
+                                                        <h5 className="m-t0">Address</h5>
+                                                        <p>1st floor, Above Swastik Plywood, 27, New Grain Mandi, Kota, 324005</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -479,8 +479,8 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
                                         <i className="fa fa-check-circle" style={{ fontSize: '60px', color: '#28a745' }}></i>
                                     </div>
                                     <h3 style={{ color: "#28a745", marginBottom: "20px" }}>Thank You!</h3>
-                                    <p>Your message has been submitted successfully.</p>
-                                    <p>We'll get back to you soon!</p>
+                                    <p>Your enquiry has been received successfully.</p>
+                                    <p>Our team will contact you shortly.</p>
                                 </div>
                             </div>
                         </div>

@@ -74,8 +74,8 @@ class BlogSingle extends React.Component {
             <>
                 <Header2 />
                 <div className="page-content ">
-                    <Banner title="Blog Detail" pagename="Blog Single" description="Our Love for Architecture
-We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                    <Banner title="Blog Detail" pagename="Blog Single" description="Better Spaces, Better Futures
+Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.." bgimage={bnrimg}/>
                     {/* SECTION CONTENT START */}
                     <div className="section-full p-t80 p-b50 inner-page-padding">
                         <div className="container">

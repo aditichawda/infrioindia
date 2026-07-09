@@ -342,7 +342,7 @@ function Shop() {
         setInquiryError(json.message || 'Something went wrong. Please try again.');
       }
     } catch (err) {
-      setInquiryError(err.message || 'Failed to submit inquiry. Please try again.');
+      setInquiryError(err.message || 'Failed to submit enquiry. Please try again.');
     } finally {
       setInquiryLoading(false);
     }

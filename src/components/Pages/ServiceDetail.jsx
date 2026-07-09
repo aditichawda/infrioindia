@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useNavigate } from 'react-router-dom';
 import Header2 from './../Common/Header2';
 import Footer from './../Common/Footer';
 import SEO from './../Common/SEO';
@@ -48,6 +48,7 @@ var bgimg2 = require('./../../images/background/cross-line2.png');
 
 
 function ServiceDetail(props) {
+    const navigate = useNavigate();
       const [label_id, setLabelId] = useState(5);
     const [data, setData] = useState({});
     const [apiData, setApiData] = useState([]);
@@ -224,6 +225,26 @@ function ServiceDetail(props) {
     const resetForm = useCallback(() => {
         setFormData({ name: "", phone: "", email: "", service: [], city: "", message: "" });
     }, []);
+
+    const handlePlanBannerClick = useCallback(() => {
+        if (typeof window === 'undefined') {
+            navigate('/register');
+            return;
+        }
+
+        try {
+            const auth = JSON.parse(localStorage.getItem('infrioAuth'));
+            if (auth && typeof auth === 'object') {
+                navigate(auth.role === 'normal' ? '/user-account' : '/partner-account');
+                return;
+            }
+        } catch (error) {
+            navigate('/register');
+            return;
+        }
+
+        navigate('/register');
+    }, [navigate]);
 
 
     const openCustomLayoutForm = () => {
@@ -423,8 +444,8 @@ function ServiceDetail(props) {
                 />
                 <Header2 />
                 <div className="page-content">
-                <Banner title={"Architecture Design & Planning"} pagename="Service Detail" description="Our Love for Architecture
-We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                <Banner title={"Architecture Design & Planning"} pagename="Service Detail" description="Better Spaces, Better Futures
+Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.." bgimage={bnrimg}/>
                     {/* SECTION CONTENT START */}
                     
                     <div className="section-full p-t80 mobile-page-padding">
@@ -499,10 +520,10 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
                             </div>
                             
                             {/* Banner Image */}
-                            <div className="banner-section m-t30 m-b30" onClick={toggleModal} style={{ cursor: 'pointer', padding: '0 clamp(10px, 2vw, 0px)' }}>
+                            <div className="banner-section m-t30 m-b30" onClick={handlePlanBannerClick} style={{ cursor: 'pointer', padding: '0 clamp(10px, 2vw, 0px)' }}>
                                 <img 
                                     src={require('./../../images/main-slider/slider2/Banner_1.jpg')} 
-                                    alt="Banner" 
+                                    alt="Get your first plan at 999 - Register Now" 
                                     style={{
                                         width: "100%", 
                                         height: "clamp(200px, 40vw, 400px)", 
@@ -534,7 +555,7 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
                                                                                                      <li>The fee may vary as per plot sizes.</li>
                                                                                                      <li>Once the layout plan is finalized and approved by you, We can further discuss the detailed drawings.</li>
                                                                                                      <li>The detailed drawings include Footing, Column, Plinth, Working with Doors & Windows, Stairs, Electrical, Plumbing, Slab, Elevation 2D working along with 3D and many more as per requirements.</li>
-                                                                                                     <li>You can also Check our <NavLink to={"/turnkey-construction"} state={{ id: 8}}>Turnkey Construction Packages</NavLink> for complete peace of mind</li>
+                                                                                                     <li>You can also Check our <NavLink to={"/turnkey-construction-plans"}>Turnkey Construction Packages</NavLink> for complete peace of mind</li>
                                                                                                  </ul>
                                                                                              </div>
                                                 </div>
@@ -1064,8 +1085,6 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
 };
 
 export default withRouter(ServiceDetail);
-
-
 
 
 

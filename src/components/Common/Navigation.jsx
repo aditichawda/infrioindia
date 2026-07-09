@@ -200,7 +200,7 @@ class Navigation extends React.Component {
                     </li> */}
                     <li><NavLink to={"/social-media"}>Social</NavLink></li>
                     <li><NavLink to={"/contact-us"}>Contact us</NavLink></li>
-                    {/* <li>
+                    <li>
                                                 <a  target='_blank' rel="noopener noreferrer" href={"https://www.solar.infrioindia.com/"} className="text-white" style={{ textDecoration: 'none', fontWeight: 500, fontSize: '15px' }}>
                                                     Infrio Solar
                                                 </a>
@@ -209,7 +209,7 @@ class Navigation extends React.Component {
                                                 <a target="_blank" rel="noopener noreferrer" href={"https://www.property.infrioindia.com/"} className="text-white" style={{ textDecoration: 'none', fontWeight: 500, fontSize: '15px' }}>
                                                     Infrio Properties
                                                 </a>
-                                            </li> */}
+                                            </li>
                     {!isLoggedIn && (
                         <>
                             <li className="mobile-drawer-top-items">

@@ -9,7 +9,6 @@ import About3 from '../Elements/About3';
 import About4 from '../Elements/About4';
 import WhatWeDo6 from './../Elements/WhatWeDo6';
 import Achievements1 from './../Elements/Achievements1';
-import Team2 from './../Elements/Team2';
 import Team1 from './../Elements/Team1';
 
 import Testimonials2 from './../Elements/Testimonials2';
@@ -53,19 +52,19 @@ class About1 extends React.Component {
                 />
                 <Header2 />
                 <div className="page-content">
-                    <Banner title="About Infrio" pagename="About 1" description="Our Love for Architecture We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                    <Banner title="About Infrio" pagename="About 1" description="Where Design Meets Execution We bring ideas to life through smart planning, elegant design, and quality construction." bgimage={bnrimg}/>
                     <About2 />
                    
                   <About3 bgcolor="bg-gray" />    
                     <About4 bgcolor="bg-gray" />         
          {/* <WhatWeDo6 /> */}
                     {/* <Achievements1 /> */}
-                    <div className="section-full bg-white">
+                    <div className="section-full bg-white p-b50">
                         <div className="container">
                             <div className="section-head">
                                 <div className="sx-separator-outer separator-center">
                                     <div className="sx-separator bg-white bg-moving bg-repeat-x" style={{ backgroundImage: 'url(' + require('./../../images/background/cross-line2.png') + ')' }}>
-                                        <h3 className="sep-line-one">Leadership Team</h3>
+                                        <h3 className="sep-line-one">Leadership &amp; Team</h3>
                                     </div>
                                 </div>
                             </div>
@@ -99,10 +98,9 @@ class About1 extends React.Component {
                                     </div>
                                 </div>
                             </div>
+                            <Team1 embedded />
                         </div>
                     </div>
-                    <Team2 />
-                    <Team1 />
                     <Testimonials2 separatoralignment="separator-center" />
                 </div>
 

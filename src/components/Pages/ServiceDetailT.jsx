@@ -379,7 +379,7 @@ function ServiceDetailT(props) {
                 />
                 <Header2 />
                 <div className="page-content">
-                <Banner title={"Turnkey Construction Projects"} pagename="Service Detail" description="Our Love for Architecture We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                <Banner title={"Turnkey Construction Projects"} pagename="Service Detail" description="Where Design Meets Execution We bring ideas to life through smart planning, elegant design, and quality construction." bgimage={bnrimg}/>
                     {/* SECTION CONTENT START */}
                     <div className="section-full p-t80 mobile-page-padding">
                         <div className="container">

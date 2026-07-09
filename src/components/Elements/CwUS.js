@@ -7,28 +7,28 @@ const services = [
         title: 'Discussion',
         flaticon: 'flaticon-sketch',
         image: require('./../../images/services/service-projects/1.jpg'),
-        description: 'Our team also provides consultations on all architectural issues, even if you need.'
+        description: 'This is going to be our first interaction where we will know each other and share information regarding our portfolio. We will also understand whether it is compatible to work on your requirement.'
     },
     {
         count: '02',
         title: 'Requirement Gathering',
         flaticon: 'flaticon-stairs',
         image: require('./../../images/services/service-projects/2.jpg'),
-        description: 'We combine Interior and Exterior Design services and often provide them as a single solution.'
+        description: 'This step is to understand the requirement correct. Our team will ask certain set of questions to understand & provide the right layout as per your requirement.'
     },
     {
         count: '03',
         title: 'Payment & Execution',
         flaticon: 'flaticon-payment',
         image: require('./../../images/services/service-projects/3.jpg'),
-        description: 'Landscape plans for drainage problems may also entail planting beds away'
+        description: 'Once we freeze the requirement, This part comes in picture. You need to pay an advance payment to start the work. Our plan starts from 999.'
     },
      {
         count: '04',
         title: 'Modifications & Delivery',
         flaticon: 'flaticon-window',
         image: require('./../../images/services/service-projects/3.jpg'),
-        description: 'Landscape plans for drainage problems may also entail planting beds away'
+        description: 'After payment done, Our team will work on your plan & revert to you with our first draft. After review, your corrections and modifications are welcome.'
     }
 ]
 var bgimg2 = require('./../../images/background/cross-line2.png');

@@ -27,6 +27,7 @@ class Footer3 extends React.Component {
                                             <li><a href="https://www.facebook.com" className="fa fa-facebook" target="_blank"></a></li>
                                             <li><a href="https://twitter.com" className="fa fa-twitter" target="_blank"></a></li>
                                             <li><a href="https://www.instagram.com" className="fa fa-instagram" target="_blank"></a></li>
+                                            <li><a href="https://www.youtube.com" className="fa fa-youtube" target="_blank"></a></li>
                                         </ul>
                                     </div>
                                 </div>

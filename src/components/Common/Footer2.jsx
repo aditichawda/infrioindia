@@ -25,12 +25,13 @@ class Footer2 extends React.Component {
                                             </NavLink>
                                         </div>
                                          <p>Plan I Build I Design</p>
-                                         <p style={{whiteSpace: 'pre-line'}}>{`Our Love for Architecture \n We are A Passionate Team Dedicated To Creating Stunning Architecture`}</p>
+                                         <p style={{whiteSpace: 'pre-line',textAlign:"left"}}>{`Better Spaces, Better Futures \n Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.`}</p>
                                         <ul className="social-icons  sx-social-links">
                                             {/* <li><a href="https://www.behance.net/" className="fa fa-behance" target="_blank"></a></li> */}
                                             <li><a href="https://www.facebook.com" className="fa fa-facebook" target="_blank"></a></li>
                                             <li><a href="https://twitter.com" className="fa fa-twitter" target="_blank"></a></li>
                                             <li><a href="https://www.instagram.com" className="fa fa-instagram" target="_blank"></a></li>
+                                            <li><a href="https://www.youtube.com" className="fa fa-youtube-play" target="_blank"></a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -114,7 +115,7 @@ class Footer2 extends React.Component {
                                     <div className="widget widget_address_outer">
                                         <h5 className="widget-title">Contact Us</h5>
                                         <ul className="widget_address">
-                                            <li>Shop no 5, Iris Park, Indore</li>
+                                            <li>1st floor, Above Swastik Plywood, 27, New Grain Mandi, Kota, 324005</li>
                                             <li>info@infrioindia.com</li>
                                             <li>(+91) 900-1457-000</li>
                                             <li>(+91) 785-1820-559</li>

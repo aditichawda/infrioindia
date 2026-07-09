@@ -967,8 +967,8 @@ function ServiceDetailInte(props) {
                 />
                 <Header2 />
                 <div className="page-content">
-                <Banner title={"Interior Design & Execution"} pagename="Service Detail" description="Our Love for Architecture
-We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                <Banner title={"Interior Design & Execution"} pagename="Service Detail" description="Better Spaces, Better Futures
+Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.." bgimage={bnrimg}/>
                     {/* SECTION CONTENT START */}
                     <div className="section-full p-t80 mobile-page-padding">
                         <div className="container">
@@ -1184,6 +1184,13 @@ We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={
                             </div>
  <div className="section-full p-b80 column-grid-4 inner-page-padding">
                         <div className="container">
+                            <div className="section-head">
+                                <div className="sx-separator-outer separator-center">
+                                    <div className="sx-separator bg-white bg-moving bg-repeat-x" style={{ backgroundImage: 'url(' + bgimg1 + ')' }}>
+                                        <h3 className="sep-line-one">Explore Interior Design Ideas</h3>
+                                    </div>
+                                </div>
+                            </div>
                             {/* Filter Nav START */}
                             <div className="filter-wrap p-b30 text-center">
                                

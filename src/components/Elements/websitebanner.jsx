@@ -19,6 +19,16 @@ export default function WebsiteBanner() {
   return (
     <section className="section-full pt-5 pb-5 bg-white">
       <div className="container">
+        <div className="section-head">
+          <div className="sx-separator-outer separator-center">
+            <div
+              className="sx-separator bg-white bg-moving bg-repeat-x"
+              style={{ backgroundImage: 'url(' + require("./../../images/background/cross-line2.png") + ')' }}
+            >
+              <h3 className="sep-line-one">Other Services</h3>
+            </div>
+          </div>
+        </div>
         <div className="seller-package-banner-grid">
           {banners.map((banner) => (
             

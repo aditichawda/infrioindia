@@ -916,7 +916,7 @@ const PartnerAccount = () => {
                     {activeTab === 'quotations' && (
                       <div>
                         <h4 className="m-b20" style={{ color: '#1a1a1a', fontWeight: 700 }}>My Quotations</h4>
-                        <p className="text-muted m-b20">Product inquiries submitted from the shop under your partner account.</p>
+                        <p className="text-muted m-b20">Product enquiries submitted from the shop under your partner account.</p>
                         {quotationsLoading ? (
                           <div className="text-center p-a40">
                             <div className="spinner-border text-primary" role="status">

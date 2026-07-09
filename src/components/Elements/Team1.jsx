@@ -1,31 +1,6 @@
 import React from 'react';
-import { NavLink } from 'react-router-dom';
-import OwlCarousel from 'react-owl-carousel';
 import 'owl.carousel/dist/assets/owl.carousel.css';
 import 'owl.carousel/dist/assets/owl.theme.default.css';
-
-const teamMembers = [
-    {
-        image: require('./../../images/our-team5/1.jpg'),
-        membername: 'Johnny Jackman',
-        position: 'Architect'
-    },
-    {
-        image: require('./../../images/our-team5/2.jpg'),
-        membername: 'Daniel Rickman',
-        position: 'Architect'
-    },
-    {
-        image: require('./../../images/our-team5/3.jpg'),
-        membername: 'Mark Norwich',
-        position: 'Finances'
-    },
-    {
-        image: require('./../../images/our-team5/1.jpg'),
-        membername: 'Nich Jonas',
-        position: 'Finances'
-    }
-]
 
 var bgimg1 = require('./../../images/background/cross-line2.png');
 
@@ -61,23 +36,47 @@ class Team1 extends React.Component {
     }
 
 
-    render() {
+    renderTeamGrid() {
          const { apiData, loading, error } = this.state;
 
-          const options = {
-            loop: true,
-            margin: 30,
-            nav: true,
-            dots: false,
-            autoplay: false,
-            navText: ['<i class="fa fa-angle-left"></i>', '<i class="fa fa-angle-right"></i>'],
-            responsive: {
-                0: { items: 1 },
-                576: { items: 2 },
-                992: { items: 3 },
-                1200: { items: 4 }
-            }
-        };
+        return (
+            <div className="section-content">
+                <div className="row team-item-four justify-content-center">
+                    {!loading && !error && apiData.slice(0,4).map((item, index) => (
+                        <div className="col-lg-3 col-md-6 col-sm-6 m-b30" key={index}>
+                            <div className="our-team-2 ">
+                                <div className="profile-image" style={{ width: '100%', height: '300px', overflow: 'hidden' }}>
+                                    <img 
+                                        src={item.icon} 
+                                        alt={item.name} 
+                                        style={{ 
+                                            width: '100%', 
+                                            height: '100%', 
+                                            objectFit: 'cover',
+                                            objectPosition: 'center'
+                                        }} 
+                                    />
+                                </div>
+                                <div className="figcaption text-black">
+                                    <h4 className="m-t0">{item.name}</h4>
+                                    <span className="m-b0">{item.designation}</span>
+                                </div>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        );
+    }
+
+    render() {
+        if (this.props.embedded) {
+            return (
+                <div className="p-t20">
+                    {this.renderTeamGrid()}
+                </div>
+            );
+        }
 
         return (
             <>
@@ -93,39 +92,7 @@ class Team1 extends React.Component {
                                                </div>
                         {/* TITLE END */}
                         {/* IMAGE CAROUSEL START */}
-                        <div className="section-content">
-                            <div className="row team-item-four">
-                                
-                                {apiData.slice(0,4).map((item, index) => (
-                                    <div className="col-lg-3 col-md-6 col-sm-6 m-b30" key={index}>
-                                        <div className="our-team-2 ">
-                                            <div className="profile-image" style={{ width: '100%', height: '300px', overflow: 'hidden' }}>
-                                                <img 
-                                                    src={item.icon} 
-                                                    alt={item.name} 
-                                                    style={{ 
-                                                        width: '100%', 
-                                                        height: '100%', 
-                                                        objectFit: 'cover',
-                                                        objectPosition: 'center'
-                                                    }} 
-                                                />
-                                                {/* <div className="icons">
-                                                    <a href="https://www.facebook.com" target="_blank"><i className="fa fa-facebook" /></a>
-                                                    <a href="https://www.twitter.com" target="_blank"> <i className="fa fa-twitter" /></a>
-                                                    <a href="https://www.instagram.com" target="_blank"> <i className="fa fa-instagram" /></a>
-                                                    <a href="https://in.linkedin.com" target="_blank"> <i className="fa fa-linkedin" /></a>
-                                                </div> */}
-                                            </div>
-                                            <div className="figcaption text-black">
-                                                <h4 className="m-t0">{item.name}</h4>
-                                                <span className="m-b0">{item.designation}</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
+                        {this.renderTeamGrid()}
                     </div>
                 </div>
             </>

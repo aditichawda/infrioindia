@@ -69,8 +69,8 @@ class ProjectGrid4 extends React.Component {
           <Banner
             title="Video Gallery"
             pagename="Video Gallery"
-            description="Our Love for Architecture
-We are A Passionate Team Dedicated To Creating Stunning Architecture."
+            description="Better Spaces, Better Futures
+Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.."
             bgimage={bnrimg}
           />
 

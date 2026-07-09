@@ -421,8 +421,8 @@ function ProjectGrid5() {
                 />
                 <Header2 />
                 <div className="page-content">
-                    <Banner title="Showcase" pagename="Showcase" description="Our Love for Architecture
-We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                    <Banner title="Showcase" pagename="Showcase" description="Better Spaces, Better Futures
+Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.." bgimage={bnrimg}/>
                     
                     {/* SECTION CONTENT START */}
                     <div className="section-full p-tb80 column-grid-4 inner-page-padding">

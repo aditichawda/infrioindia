@@ -8,7 +8,6 @@ import WhatWeDo2 from './../Elements/WhatWeDo2';
 import WhatWeDo5 from './../Elements/WhatWeDo5';
 import WhatWeDo6 from './../Elements/WhatWeDo6';
 import Projects2 from './../Elements/Projects2';
-import Team2 from './../Elements/Team2';
 import Services2 from './../Elements/Services2';
 import Blog1 from './../Elements/Blog1';
 import Statistics1 from './../Elements/Statistics1';
@@ -119,12 +118,12 @@ class Home2 extends React.Component {
                     <Projects2 />
 
                       <Statistics1 />
-                      <div className="section-full p-t50 bg-white">
+                      <div className="section-full p-t50 p-b50 bg-white">
                         <div className="container">
                             <div className="section-head">
                                 <div className="sx-separator-outer separator-center">
                                     <div className="sx-separator bg-white bg-moving bg-repeat-x" style={{ backgroundImage: 'url(' + require('./../../images/background/cross-line2.png') + ')' }}>
-                                        <h3 className="sep-line-one">Leadership Team</h3>
+                                        <h3 className="sep-line-one">Leadership &amp; Team</h3>
                                     </div>
                                 </div>
                             </div>
@@ -158,10 +157,9 @@ class Home2 extends React.Component {
                                     </div>
                                 </div>
                             </div>
+                            <Team1 embedded />
                         </div>
                     </div>
-                    <Team2 />
-                  <Team1 />
                     <Blog1 />
                         
                  <div className="section-full overlay-wraper sx-bg-secondry mobile-page-padding p-t80 p-b50 bg-parallax ml-auto" data-stellar-background-ratio="0.5" style={{ backgroundImage: 'url(' + bgimg1 + ')', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'repeat' }}>

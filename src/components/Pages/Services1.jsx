@@ -81,8 +81,8 @@ constructor(props) {
                 />
                 <Header2 />
                 <div className="page-content">
-                    <Banner title="All Services" pagename="Services" description="Our Love for Architecture
-We are A Passionate Team Dedicated To Creating Stunning Architecture." bgimage={bnrimg}/>
+                    <Banner title="All Services" pagename="Services" description="Better Spaces, Better Futures
+Infrio India delivers trusted architecture, construction, and infrastructure solutions from planning to execution.." bgimage={bnrimg}/>
                     {/* <WhatWeDo6 /> */}
                      <Services1 />
                     {/* <Services6 /> */}
