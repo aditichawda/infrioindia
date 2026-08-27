@@ -6,6 +6,7 @@ import Banner from '../Elements/Banner';
 
 const bannerImg = require('./../../images/banner/4.jpg');
 const bgimg2 = require('./../../images/background/cross-line2.png');
+const layoutAccessKey = 'infrioArchitectureLayoutAccess';
 
 const ArchitectureLayoutLibrary = () => {
   const navigate = useNavigate();
@@ -13,6 +14,7 @@ const ArchitectureLayoutLibrary = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [hasLayoutAccess, setHasLayoutAccess] = useState(false);
   const [showGalleryModal, setShowGalleryModal] = useState(false);
   const [galleryPhotos, setGalleryPhotos] = useState([]);
   const [currentPhotoIndex, setCurrentPhotoIndex] = useState(0);
@@ -60,7 +62,9 @@ const ArchitectureLayoutLibrary = () => {
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      setIsAuthenticated(!!localStorage.getItem('infrioAuth'));
+      const loggedIn = !!localStorage.getItem('infrioAuth');
+      setIsAuthenticated(loggedIn);
+      setHasLayoutAccess(loggedIn || localStorage.getItem(layoutAccessKey) === 'true');
     }
     fetchLayouts();
   }, []);
@@ -255,6 +259,11 @@ const ArchitectureLayoutLibrary = () => {
 
   // Layout download enquiry handlers
   const handleLayoutDownloadClick = (layout) => {
+    if (isAuthenticated || hasLayoutAccess) {
+      openGalleryModal(layout);
+      return;
+    }
+
     setSelectedLayout(layout);
     setShowLayoutForm(true);
   };
@@ -296,9 +305,17 @@ const ArchitectureLayoutLibrary = () => {
         setLayoutSubmitting(false);
         setLayoutSuccessMessage(result.message || 'Enquiry submitted successfully');
         setLayoutSuccess(true);
+        if (typeof window !== 'undefined') {
+          localStorage.setItem(layoutAccessKey, 'true');
+        }
+        setHasLayoutAccess(true);
+        const layoutToOpen = selectedLayout;
         setTimeout(() => {
           closeLayoutForm();
-        }, 2000);
+          if (layoutToOpen) {
+            openGalleryModal(layoutToOpen);
+          }
+        }, 1500);
       } else {
         setLayoutSubmitting(false);
         alert(result.message || 'Failed to submit enquiry. Please try again.');
@@ -416,7 +433,7 @@ const ArchitectureLayoutLibrary = () => {
                         </ul>
                         <button
                           className="site-button btn-sm mt-auto"
-                          onClick={() => isAuthenticated ? openGalleryModal(layout) : handleLayoutDownloadClick(layout)}
+                          onClick={() => handleLayoutDownloadClick(layout)}
                         >
                           View Layout
                         </button>
@@ -946,4 +963,3 @@ const ArchitectureLayoutLibrary = () => {
 };
 
 export default ArchitectureLayoutLibrary;
-

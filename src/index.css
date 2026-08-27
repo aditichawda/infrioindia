@@ -331,3 +331,32 @@ code {
 .quotation-list-wrap .quotation-list-card .border-top {
   border-color: #e0e0e0 !important;
 }
+.more-from-us-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.more-from-us-list li {
+  margin-bottom: 14px;
+}
+
+.more-from-us-list a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.more-from-us-logo {
+  display: block;
+  width: 150px;
+  height: auto;
+  max-height: 55px;
+  object-fit: contain;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.more-from-us-logo:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}

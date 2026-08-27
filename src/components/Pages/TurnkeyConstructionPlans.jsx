@@ -7,6 +7,7 @@ import SEO from '../Common/SEO';
 
 const bannerImg = require('./../../images/banner/4.jpg');
 const bgimg2 = require('./../../images/background/cross-line2.png');
+const turnkeyPlanAccessKey = 'infrioTurnkeyPlanAccess';
 
 const TurnkeyConstructionPlans = () => {
   const navigate = useNavigate();
@@ -14,6 +15,7 @@ const TurnkeyConstructionPlans = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [hasPlanAccess, setHasPlanAccess] = useState(false);
   const [selectedPlan, setSelectedPlan] = useState(null);
   const [showPlanEnquiryModal, setShowPlanEnquiryModal] = useState(false);
   const [showPlanViewer, setShowPlanViewer] = useState(false);
@@ -78,7 +80,9 @@ const TurnkeyConstructionPlans = () => {
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      setIsAuthenticated(!!localStorage.getItem('infrioAuth'));
+      const loggedIn = !!localStorage.getItem('infrioAuth');
+      setIsAuthenticated(loggedIn);
+      setHasPlanAccess(loggedIn || localStorage.getItem(turnkeyPlanAccessKey) === 'true');
     }
     fetchPlans();
   }, []);
@@ -115,6 +119,13 @@ const TurnkeyConstructionPlans = () => {
     //   return;
     // }
     setSelectedPlan(plan);
+
+    if (isAuthenticated || hasPlanAccess) {
+      setPlanToViewUrl(plan?.pdf || plan?.image);
+      setShowPlanViewer(true);
+      return;
+    }
+
     setShowSimpleEnquiryModal(true);
   };
 
@@ -205,6 +216,10 @@ const TurnkeyConstructionPlans = () => {
       if (result.status) {
         setSimpleEnquirySuccessMessage(result.message || 'Enquiry submitted successfully');
         setSimpleEnquirySuccess(true);
+        if (typeof window !== 'undefined') {
+          localStorage.setItem(turnkeyPlanAccessKey, 'true');
+        }
+        setHasPlanAccess(true);
       } else {
         alert(result.message || 'Failed to submit enquiry.');
       }
@@ -999,4 +1014,3 @@ const TurnkeyConstructionPlans = () => {
 };
 
 export default TurnkeyConstructionPlans;
-

@@ -26,10 +26,9 @@ class Footer extends React.Component {
                                          <p style={{whiteSpace: 'pre-line'}}>{`Our Love for Architecture \n We are A Passionate Team Dedicated To Creating Stunning Architecture`}</p>
                                         <ul className="social-icons  sx-social-links">
                                             {/* <li><a href="https://www.behance.net/" className="fa fa-behance" target="_blank"></a></li> */}
-                                            <li><a href="https://www.facebook.com" className="fa fa-facebook" target="_blank"></a></li>
-                                            <li><a href="https://twitter.com" className="fa fa-twitter" target="_blank"></a></li>
-                                            <li><a href="https://www.instagram.com" className="fa fa-instagram" target="_blank"></a></li>
-                                            <li><a href="https://www.youtube.com" className="fa fa-youtube" target="_blank"></a></li>
+                                            <li><a href="https://www.facebook.com/share/19HLdHfJ3u/?mibextid=wwXIfr" className="fa fa-facebook" target="_blank"></a></li>
+                                            <li><a href="https://www.instagram.com/infrio_architects?utm_source=qr" className="fa fa-instagram" target="_blank"></a></li>
+                                            <li><a href="https://youtube.com/@apnaghar4u?si=y0hb75zd8aYL2wB8" className="fa fa-youtube" target="_blank"></a></li>
                                         </ul>
                                     </div>
                                 </div>

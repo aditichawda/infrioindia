@@ -60,6 +60,8 @@ const UserAccount = () => {
     const auth = safeJsonParse(authData, null);
     if (!auth || typeof auth !== 'object') {
       localStorage.removeItem('infrioAuth');
+      localStorage.removeItem('infrioArchitectureLayoutAccess');
+      localStorage.removeItem('infrioTurnkeyPlanAccess');
       navigate('/login');
       return;
     }
@@ -229,6 +231,8 @@ const UserAccount = () => {
   const handleLogout = () => {
     localStorage.removeItem('infrioAuth');
     localStorage.removeItem('userInfo');
+    localStorage.removeItem('infrioArchitectureLayoutAccess');
+    localStorage.removeItem('infrioTurnkeyPlanAccess');
     navigate('/login');
   };
 
@@ -746,4 +750,3 @@ const UserAccount = () => {
 };
 
 export default UserAccount;
-

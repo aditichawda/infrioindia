@@ -230,6 +230,8 @@ const PartnerAccount = () => {
     const auth = safeJsonParse(authData, null);
     if (!auth || typeof auth !== 'object') {
       localStorage.removeItem('infrioAuth');
+      localStorage.removeItem('infrioArchitectureLayoutAccess');
+      localStorage.removeItem('infrioTurnkeyPlanAccess');
       navigate('/login');
       return;
     }
@@ -433,6 +435,8 @@ const PartnerAccount = () => {
   const handleLogout = () => {
     localStorage.removeItem('infrioAuth');
     localStorage.removeItem('partnerInfo');
+    localStorage.removeItem('infrioArchitectureLayoutAccess');
+    localStorage.removeItem('infrioTurnkeyPlanAccess');
     navigate('/login');
   };
 
@@ -1129,4 +1133,3 @@ const PartnerAccount = () => {
 };
 
 export default PartnerAccount;
-

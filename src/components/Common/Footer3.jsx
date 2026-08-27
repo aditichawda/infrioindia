@@ -24,10 +24,9 @@ class Footer3 extends React.Component {
                                         <p>7X Theme is a minimal html template for interior and architecture purpose. Today we can tell you, thanks to your passion, hard work creativity.</p>
                                         <ul className="social-icons  sx-social-links">
                                             <li><a href="https://www.behance.net/" className="fa fa-behance" target="_blank"></a></li>
-                                            <li><a href="https://www.facebook.com" className="fa fa-facebook" target="_blank"></a></li>
-                                            <li><a href="https://twitter.com" className="fa fa-twitter" target="_blank"></a></li>
-                                            <li><a href="https://www.instagram.com" className="fa fa-instagram" target="_blank"></a></li>
-                                            <li><a href="https://www.youtube.com" className="fa fa-youtube" target="_blank"></a></li>
+                                            <li><a href="https://www.facebook.com/share/19HLdHfJ3u/?mibextid=wwXIfr" className="fa fa-facebook" target="_blank"></a></li>
+                                            <li><a href="https://www.instagram.com/infrio_architects?utm_source=qr" className="fa fa-instagram" target="_blank"></a></li>
+                                            <li><a href="https://youtube.com/@apnaghar4u?si=y0hb75zd8aYL2wB8" className="fa fa-youtube" target="_blank"></a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -125,8 +124,8 @@ class Footer3 extends React.Component {
                                 <div className="row">
                                     <div className="col-lg-8 col-md-6 col-sm-12">
                                         <div className="call-to-action-left">
-                                            <h5 className="text-uppercase m-b10 m-t0">Subscribe to our newsletter!</h5>
-                                            <span>Never Miss Anything From 7xtheme By Signing Up To Our Newsletter.</span>
+                                            <h5 className="text-uppercase m-b10 m-t0">Subscribe to our Youtube channel!</h5>
+                                            <span>Never Miss Anything From Infrio By Signing Up To Our Youtube channel.</span>
                                         </div>
                                     </div>
                                     <div className="col-lg-4 col-md-6 col-sm-12">

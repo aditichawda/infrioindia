@@ -182,6 +182,8 @@ const PartnerAccount = () => {
   const handleLogout = () => {
     localStorage.removeItem('infrioAuth');
     localStorage.removeItem('partnerInfo');
+    localStorage.removeItem('infrioArchitectureLayoutAccess');
+    localStorage.removeItem('infrioTurnkeyPlanAccess');
     navigate('/login');
   };
 
